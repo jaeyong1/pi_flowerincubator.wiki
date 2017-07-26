@@ -1,9 +1,8 @@
 raspberry pi for flower incubator
-
-#install samba
+## install samba
 pi@raspberrypi:~ $ sudo apt-get install samba samba-common-bin
 
-[add pi user] 
+## add pi user
 pi@raspberrypi:~ $ sudo smbpasswd -a pi
 
 [add config for pi user] 
