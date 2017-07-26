@@ -3,7 +3,7 @@ pi@raspberrypi:~ $ python garden/pi_flowerincubator/flowerincubator.py
 
 
 ## run automatically when boot up
-pi@raspberrypi:~ $ sudo vi /etc/rc.local
+sudo nano /etc/profile
 
-    python garden/pi_flowerincubator/flowerincubator.py
+    python /home/pi/garden/pi_flowerincubator/flowerincubator.py
 
