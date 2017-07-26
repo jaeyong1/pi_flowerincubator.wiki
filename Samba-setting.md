@@ -16,3 +16,6 @@ pi@raspberrypi:~ $ sudo vi /etc/samba/smb.conf
 
 ## samba restart
 pi@raspberrypi:~ $ service smbd restart
+
+## access example
+\\192.168.0.9\pi\garden\pi_flowerincubator
