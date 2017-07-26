@@ -5,7 +5,7 @@ pi@raspberrypi:~ $ sudo apt-get install samba samba-common-bin
 ## add pi user
 pi@raspberrypi:~ $ sudo smbpasswd -a pi
 
-[add config for pi user] 
+## add config for pi user
 pi@raspberrypi:~ $ sudo vi /etc/samba/smb.conf
 
     [pi] 
@@ -15,4 +15,5 @@ pi@raspberrypi:~ $ sudo vi /etc/samba/smb.conf
     writable = yes 
     browseable = yes
 
+## samba restart
 pi@raspberrypi:~ $ service smbd restart
