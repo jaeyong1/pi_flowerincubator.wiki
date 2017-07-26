@@ -8,6 +8,8 @@ add at last line<br>
 
     python /home/pi/garden/pi_flowerincubator/flowerincubator.py &
 
+>>> 문제점.. 부팅중 3번 실행됨
+
 ## Check process
 
     ps -ef
