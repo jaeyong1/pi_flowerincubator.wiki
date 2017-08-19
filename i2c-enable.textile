@@ -5,6 +5,11 @@
 => YES
 => Finish
 
+# sudo vi /boot/config.txt
+(remove #)
+dtparam=i2c_arm=on
+
+
 # apt-get install i2c-tools
 # poweroff
 
