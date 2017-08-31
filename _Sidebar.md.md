@@ -1,5 +1,6 @@
 # Introduction
 * [Home][home]
+* [Home(KOR)][home]
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 # Python code for RasberryPi
@@ -8,6 +9,7 @@
 # PHP code for Web
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
+* 카카오톡 자동응답
 # Reference code
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
