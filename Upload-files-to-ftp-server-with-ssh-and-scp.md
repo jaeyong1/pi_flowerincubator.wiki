@@ -16,7 +16,7 @@ In this case, you have to type your password every time when you run it, but you
 이 경우 실행할때마다 비밀번호를 매번 쳐야하는데, 이를 쉘스크립트 자동화 하기 위해서 sshpass를 같이 사용합니다.
 
 
-### Insetall the sshpass
+# Insetall the sshpass
 ````
 # sudo apt-get install sshpass -y
 ````
