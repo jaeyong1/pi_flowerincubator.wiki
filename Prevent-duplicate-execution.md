@@ -9,7 +9,7 @@ $ su
 # pip install tendo
 ````
 
-Add to###  the top of Python code
+### Add to the top of Python code
 ````
 from tendo import singleton
 me = singleton.SingleInstance()
