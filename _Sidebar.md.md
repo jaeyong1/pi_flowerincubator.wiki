@@ -1,6 +1,9 @@
 # Introduction
 * [Home][home]
 * [Home(KOR)][homekor]
+# Hardware
+* [Components][comp]
+* [Circuit][circuit]
 # Python code for RaspberryPi
 * [Prevent duplicate execution][singleton]
 * [upload image to ftp][sshupload]
@@ -34,6 +37,8 @@
 [wlan]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-wireless-LAN-interface-to-access-the-Internet
 [db]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Database-queries-of-mySQL
 [showphp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/PHP-pages-to-show-database-information
+[circuit]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Circuit
+[comp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Component
 [setphp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/PHP-pages-to-set-database-information
 [kakao]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Auto-reply-for-KAKAO-TALK
 [refsite]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Reference-site
