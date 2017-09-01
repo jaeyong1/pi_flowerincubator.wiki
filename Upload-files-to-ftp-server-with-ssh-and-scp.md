@@ -36,10 +36,11 @@ In this case, you have to type your password every time when you run it, but you
 
 
 ### Python code
+- get current path
+- upload image file to ftp server
 ````
 import os;
    ....
 curpath = os.getcwd()
-print("try to upload pic file")
-os.system("sshpass -p qk****1! scp " + curpath + "/image.jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures")
+os.system("sshpass -p *Passw0rd* scp " + curpath + "/image.jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures")
 ````
