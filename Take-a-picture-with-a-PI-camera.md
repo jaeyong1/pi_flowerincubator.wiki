@@ -1,7 +1,7 @@
-When the timer expires in the program, take a picture, save it as a file, and resize it.  
+When the timer that waits for one hour expires, take a picture, save it as a file, and resize it.  
 For more information about shell commands, see [Enable PI Camera](https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-PI-Camera)
 
-프로그램에서 타이머가 만료되면 사진을 찍어 파일로 저장하고 리사이즈를 한다.  
+한시간짜리 타이머가 만료되면 사진을 찍어 파일로 저장하고 리사이즈를 한다.  
 쉘커맨드는 자세한 설명은 [Enable PI Camera](https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-PI-Camera)에 있다.
 
 ### Python code
