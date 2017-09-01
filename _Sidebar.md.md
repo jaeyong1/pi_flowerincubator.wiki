@@ -9,6 +9,7 @@
 * [Prevent duplicate execution][singleton]
 * [Run automatically after boot][autostart]
 * [upload image to ftp][sshupload]
+* [Enable Wireless LAN][wlan]
 # PHP code for Web
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
@@ -26,3 +27,4 @@
 [singleton]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-duplicate-execution
 [autostart]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
 [sshupload]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Upload-files-to-ftp-server-with-ssh-and-scp
+[wlan]: 
