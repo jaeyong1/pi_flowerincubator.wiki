@@ -21,8 +21,7 @@ def takepicture():
 	os.system(shellcmd)
 	
 	print("resize image")
-	#convert 2017-08-28_16-10-09.jpg -resize 1024 2017-08-28_16-10-09.jpg #width:1024
-	resizecmd = "convert " + curpath + "/"+ s +".jpg -resize 1024 " + curpath + "/"+ s +".jpg"
+	resizecmd = "convert " + curpath + "/"+ s +".jpg -resize 1024 " + curpath + "/"+ s +".jpg"  #width:1024
 	os.system(resizecmd)
 	
 ````
