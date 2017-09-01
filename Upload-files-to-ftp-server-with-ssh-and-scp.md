@@ -21,17 +21,17 @@ In this case, you have to type your password every time when you run it, but you
 # sudo apt-get install sshpass -y
 ````
 
-2. Example of ssh and scp combination(sshpass와 scp를 조합해서 실행 예)
+### 2-1. Example of ssh and scp combination(sshpass와 scp를 조합해서 실행 예)
 ````
   # sshpass -p qk***! scp /home/pi/garden/image.jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures
 ````
 
-2-1. Read password from file(For the purpose of hiding passwords from the command line)
+### 2-1. Read password from file(For the purpose of hiding passwords from the command line)
 ````
   # sshpass -f /home/pi/garden/ftppassword.txt scp /home/pi/garden/image.jpg 
 ````
 
-3. Python code
+### 3. Python code
 ````
 import os;
    ....
