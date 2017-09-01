@@ -31,7 +31,11 @@ In this case, you have to type your password every time when you run it, but you
   # sshpass -f /home/pi/garden/ftppassword.txt scp /home/pi/garden/image.jpg 
 ````
 
-### Python code for it
+### Python code
 ````
-
+import os;
+   ....
+print("try to upload pic file")
+os.system("sshpass -p qk****1! scp " + curpath + "/"+ s +".jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures")
+os.system("rm " + curpath + "/"+ s +".jpg")
 ````
