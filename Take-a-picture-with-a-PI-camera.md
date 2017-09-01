@@ -1,5 +1,6 @@
-프로그램에서 타이머가 만료되면 사진을 찍어 파일로 저장하고 리사이즈를 한다.
-쉘커맨드는 자세한 설명은 Enable PI Cam
+프로그램에서 타이머가 만료되면 사진을 찍어 파일로 저장하고 리사이즈를 한다.  
+쉘커맨드는 자세한 설명은 [Enable PI Camera][https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-PI-Camera] 에 있다.
+
 ### Python code
 ````
 import os;
