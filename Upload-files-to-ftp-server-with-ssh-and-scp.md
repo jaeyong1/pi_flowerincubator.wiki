@@ -1,10 +1,13 @@
-PI카메라로 찍은사진을 웹서버(cafe24.com)에 FTP로 접속해서 올리는 과정입니다.
+It is the system command for uploading the pictures taken with the PI camera to the web server(cafe24.com) by FTP.
+
+PI카메라로 찍은사진을 웹서버(cafe24.com)에 FTP로 접속해서 올리는 시스템명령어 입니다.
+
 ----
 이미지파일을 FTP 서버로 올리기 위해서..
 To send image file to my FTP server(jaeyong1.cafe24.com) use ssh
 
-Source : /home/pi/garden/image.jpg
-Destination : FTP server..
+# Source file: /home/pi/garden/image.jpg
+# Destination : /www/garden/pictures
 
 [명령어]
 # scp /home/pi/garden/image.jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures
