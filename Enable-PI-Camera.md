@@ -41,8 +41,11 @@ raspivid -o video.h264
 ````
 
 리사이즈를 위해서 ..
+````
 sudo apt-get install imagemagick
-예시
+````
+Example
+````
 convert example.png -resize 200×100 example.png
 convert example.png -resize 200 example.png (가로만 설정)
-----
+````
