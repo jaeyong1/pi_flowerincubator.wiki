@@ -22,7 +22,7 @@
 [homekor]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Home_Korean
 [sleepmode]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-entry-into-sleep-mode
 [picam]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-PI-Camera
-[setsamba] : https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-Samba-service
-[singleton] : https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-duplicate-execution
-[autostart] : https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
-[sshupload] : https://github.com/jaeyong1/pi_flowerincubator/wiki/Upload-files-to-ftp-server-with-ssh-and-scp
+[setsamba]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-Samba-service
+[singleton]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-duplicate-execution
+[autostart]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
+[sshupload]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Upload-files-to-ftp-server-with-ssh-and-scp
