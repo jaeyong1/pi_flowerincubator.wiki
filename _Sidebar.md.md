@@ -31,4 +31,4 @@
 [showphp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/PHP-pages-to-show-database-information
 [setphp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/PHP-pages-to-set-database-information
 [kakao]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Auto-reply-for-KAKAO-TALK
-[ref]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Reference-site
+[refsite]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Reference-site
