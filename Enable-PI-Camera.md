@@ -5,8 +5,8 @@ sudo apt-get update
 sudo apt-get upgrade
 ````
 
-### 2. Runs raspberry pie settings and turns camera use on.  
-- 라즈베리파이 설정에서 카메라 사용을 enable로 바꿉니다.
+### 2. Runs raspberry pi settings and turns camera use on.  
+라즈베리파이 설정에서 카메라 사용을 enable로 바꿉니다.
 ````
 pi@raspberrypi:~ $ sudo raspi-config
 -> 5 Interface Options 
@@ -15,8 +15,9 @@ pi@raspberrypi:~ $ sudo raspi-config
 -> Reboot
 ````
 
-### 3. After reboot, raspistill or raspivid commands for using pi camera.    
+### 3. After reboot, you can use raspistill and raspivid commands for using pi camera.  
 재부팅 후 raspistill 또는 raspivid 명령어로 카메라를 사용합니다.  
+
 사진 촬영(5초 후 촬영) - image.jpg로 저장됩니다.
 raspistill -o image.jpg
 
