@@ -1,1 +1,2 @@
-[카카오톡 자동응답 GITHUB](https://github.com/plusfriend/auto_reply)
+[카카오톡 자동응답 GITHUB]
+[https://github.com/plusfriend/auto_reply](https://github.com/plusfriend/auto_reply)
