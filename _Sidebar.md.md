@@ -6,8 +6,8 @@
 * [Circuit][circuit]
 # Python code for RaspberryPi
 * [Prevent duplicate execution][singleton]
-* [upload image to ftp][sshupload]
-* [take picture with PI camera][takepic]
+* [Upload image to ftp][sshupload]
+* [Take picture with PI camera][takepic]
 * [Check temperature and humidity][humidtemp]
 # System Setting for RaspberryPi
 * [PI camera setting][picam]
