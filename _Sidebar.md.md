@@ -1,8 +1,6 @@
 # Introduction
 * [Home][home]
 * [Home(KOR)][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
 # Python code for RasberryPi
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
