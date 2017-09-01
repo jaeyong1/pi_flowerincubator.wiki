@@ -1,5 +1,5 @@
 # Introduction
-* [Home][home]
+* [Home]https://github.com/jaeyong1/pi_flowerincubator/wiki
 * [Home(KOR)][home]
 # Python code for RasberryPi
 * [Technical documentation][techdocs]
