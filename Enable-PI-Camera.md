@@ -1,18 +1,22 @@
-----
-1. 우선 라즈베리 파이를 최신 버전으로 업그레이드 해줍니다.
+### 1. First, upgrade to the latest version of Raspberry Pi.  
+먼저 apt-get을 최신 버전으로 업데이트, 업그레이드 합니다.
+````
 sudo apt-get update
 sudo apt-get upgrade
+````
 
-2. 라즈베리 파이 설정으로 가서 카메라 사용을 enable로 바꿔줍니다.
- (1) 터미널에서 sudo raspi-config 를 입력합니다.
-sudo raspi-config
+### 2. Runs raspberry pie settings and turns camera use on.  
+- 라즈베리파이 설정에서 카메라 사용을 enable로 바꿉니다.
+````
+pi@raspberrypi:~ $ sudo raspi-config
+-> 5 Interface Options 
+-> P1 Camera 
+-> Enable Camera
+-> Reboot
+````
 
- (2) Raspi-config 화면에서 5번 Enable Camera 선택합니다.
-
- (3) Enable을 선택하고 설정창을 나옵니다.(설정 완료후 reboot 해줍니다.)
-
-
-3. 재부팅 후 raspistill / raspivid 명령어로 카메라를 사용해 봅시다.
+### 3. After reboot, raspistill or raspivid commands for using pi camera.    
+재부팅 후 raspistill 또는 raspivid 명령어로 카메라를 사용합니다.  
 사진 촬영(5초 후 촬영) - image.jpg로 저장됩니다.
 raspistill -o image.jpg
 
