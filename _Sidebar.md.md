@@ -17,6 +17,7 @@
 * [PHP pages to show information][showphp]
 * [PHP pages to set information][setphp]
 * [KAKAO API, 카카오톡 자동응답][kakao]
+* [Get latest image file][sortfile]
 # Reference
 * [Reference sites][refsite]
 
@@ -36,3 +37,4 @@
 [setphp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/PHP-pages-to-set-database-information
 [kakao]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Auto-reply-for-KAKAO-TALK
 [refsite]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Reference-site
+[sortfile]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Get-latest-image-file
