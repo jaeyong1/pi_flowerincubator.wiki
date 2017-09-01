@@ -16,26 +16,26 @@ In this case, you have to type your password every time when you run it, but you
 이 경우 실행할때마다 비밀번호를 매번 쳐야하는데, 이를 쉘스크립트 자동화 하기 위해서 sshpass를 같이 사용합니다.
 
 
-# Insetall the sshpass
+- Insetall the sshpass
 ````
 # sudo apt-get install sshpass -y
 ````
 
-# 1. Example of ssh and scp combination(sshpass와 scp를 조합해서 실행 예)
+* Example of ssh and scp combination(sshpass와 scp를 조합해서 실행 예)
 ````
   # sshpass -p qk***! scp /home/pi/garden/image.jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures
 ````
 
-# 2. Read password from file(For the purpose of hiding passwords from the command line)
+* Read password from file(For the purpose of hiding passwords from the command line)
 ````
   # sshpass -f /home/pi/garden/ftppassword.txt scp /home/pi/garden/image.jpg 
 ````
 
-### Python code
+* Python code
 ````
 import os;
    ....
+curpath = os.getcwd()
 print("try to upload pic file")
 os.system("sshpass -p qk****1! scp " + curpath + "/"+ s +".jpg jaeyong1@jaeyong1.cafe24.com:www/garden/pictures")
-os.system("rm " + curpath + "/"+ s +".jpg")
 ````
