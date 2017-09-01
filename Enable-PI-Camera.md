@@ -1,4 +1,4 @@
-### 1. First, upgrade to the latest version of Raspberry Pi.  
+### 1. First, upgrade apt-get to the latest version.
 먼저 apt-get을 최신 버전으로 업데이트, 업그레이드 합니다.
 ````
 sudo apt-get update
@@ -18,10 +18,10 @@ pi@raspberrypi:~ $ sudo raspi-config
 ### 3. After reboot, you can use raspistill and raspivid commands for using pi camera.  
 재부팅 후 raspistill 또는 raspivid 명령어로 카메라를 사용합니다.  
 
-사진 촬영(5초 후 촬영) - image.jpg로 저장됩니다.
+사진 촬영(기본값:5초 후 촬영) - image.jpg로 저장됩니다.
 raspistill -o image.jpg
 
-동영상 촬영(5초간 촬영) - video.h264로 저장됩니다.
+동영상 촬영(기본값:5초간 촬영) - video.h264로 저장됩니다.
 raspivid -o video.h264
 
 주로 사용하는 명령어
