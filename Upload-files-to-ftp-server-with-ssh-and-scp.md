@@ -4,8 +4,8 @@ The file path of a photo file and the directory on the ftp server are as follows
 PI카메라로 찍은사진을 웹서버(cafe24.com)에 FTP로 접속해서 올리는 리눅스 시스템명령어 입니다.
 사진파일경로와 서버의 디렉토리는 다음과 같습니다.
 
-### Source. image file: /home/pi/garden/image.jpg
-### Destination. ftp directory path : /www/garden/pictures
+- Source. image file: /home/pi/garden/image.jpg
+- Destination. ftp directory path : /www/garden/pictures
 
 [시스템명령어]
 ````
