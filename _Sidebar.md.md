@@ -2,13 +2,14 @@
 * [Home][home]
 * [Home(KOR)][homekor]
 # Python code for RaspberryPi
-* [Prevent entry into sleep mode][sleepmode]
-* [PI camera setting][picam]
-* [Samba setting][setsamba]
-# System Setting for RaspberryPi
 * [Prevent duplicate execution][singleton]
-* [Run automatically after boot][autostart]
 * [upload image to ftp][sshupload]
+* [take picture with PI camera][takepic]
+# System Setting for RaspberryPi
+* [PI camera setting][picam]
+* [Prevent entry into sleep mode][sleepmode]
+* [Samba setting][setsamba]
+* [Run automatically after boot][autostart]
 * [Enable Wireless LAN][wlan]
 # PHP code for Web
 * [mySQL DB Queries][db]
@@ -23,6 +24,7 @@
 [sleepmode]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-entry-into-sleep-mode
 [picam]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-PI-Camera
 [setsamba]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-Samba-service
+[takepic]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Take-a-picture-with-a-PI-camera
 [singleton]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-duplicate-execution
 [autostart]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
 [sshupload]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Upload-files-to-ftp-server-with-ssh-and-scp
