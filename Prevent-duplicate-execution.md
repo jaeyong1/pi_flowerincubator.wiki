@@ -18,3 +18,8 @@ $ su
 from tendo import singleton
 me = singleton.SingleInstance()
 ````
+
+### A message is output at the time of duplicate execution and terminated.
+````
+Another instance is already running, quitting.
+````
