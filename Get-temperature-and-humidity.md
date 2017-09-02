@@ -170,7 +170,8 @@ $ cp dht.lib ~/garden/pi_flowerincubator/
 import subprocess
 
 def get_humidity_temperature(returnlst):
-	batcmd="./dht.lib"
+	curpath = os.getcwd()
+	batcmd= "." + curpath + "/dht.lib"
 	resultbat = subprocess.check_output(batcmd, shell=True)
 	#print("----\n" + resultbat + "------")
 	lstbat = resultbat.split('\n')
