@@ -143,7 +143,7 @@ int main( void )
 }
 ````
 
-### 4. build my c codes
+### 4. build my c codes with wiringPi library
 ````
 $ gcc dht.c -o dht.lib -lwiringPi
 ````
