@@ -164,7 +164,7 @@ OK. Humidity = 51.7 % Temperature = 28.6 *C
 $ cp dht.lib ~/garden/pi_flowerincubator/
 ````
 
-## 7. Python code to get humidity and temperature data
+### 7. Python code to get humidity and temperature data
 - Python code to wrapping the dht.lib(c library)
 ````
 import subprocess
