@@ -11,7 +11,7 @@ Shopping at : [Eleparts](http://eleparts.co.kr/EPXHLWDP)
 
 ### Reference site
 **Wiring PI**  
-http://wiringpi.com/download-and-install/
-**C code for DHT22 Sensor**
-http://www.uugear.com/portfolio/read-dht1122-temperature-humidity-sensor-from-raspberry-pi/
+http://wiringpi.com/download-and-install/  
+**C code for DHT22 Sensor**  
+http://www.uugear.com/portfolio/read-dht1122-temperature-humidity-sensor-from-raspberry-pi/  
   
