@@ -11,8 +11,13 @@ Shopping at : [Eleparts](http://eleparts.co.kr/EPXHLWDP)
 ### 1. Get WiringPi from GIT
 ````
 $ git clone git://git.drogon.net/wiringPi
+````  
+
+### 2. build
 ````
-### 2. 
+$ cd wiringPi/
+$ ./build
+````
 ### Reference site
 **Wiring PI**  
 http://wiringpi.com/download-and-install/  
