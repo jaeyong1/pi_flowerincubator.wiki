@@ -164,6 +164,37 @@ OK. Humidity = 51.7 % Temperature = 28.6 *C
 $ cp dht.lib ~/garden/pi_flowerincubator/
 ````
 
+## 6. Python code to get humidity and temperature data
+- Python code to wrapping the dht.lib(c library)
+````
+import subprocess
+
+def get_humidity_temperature(returnlst):
+	batcmd="./dht.lib"
+	resultbat = subprocess.check_output(batcmd, shell=True)
+	#print("----\n" + resultbat + "------")
+	lstbat = resultbat.split('\n')
+	for i in range (0, len(lstbat)):
+		if "Failed" in lstbat[i]:
+			return False
+		if "OK." in lstbat[i]:
+			#print("Found : " + lstbat[i])
+			lstchar = lstbat[i].split(' ')
+			returnlst[0] = lstchar[3] # humidity
+			returnlst[1] = lstchar[7] # temperature
+			print("[dht] humidity = " + returnlst[0] + " %")
+			print("[dht] temperature = " + returnlst[1] + " *C")
+			return True
+````
+- use it
+````
+def main():
+	lst=["",""]
+	if (get_humidity_temperature(lst) == True):		
+		print("[main] humidity = " + lst[0])
+		print("[main] temperature = " + lst[1])
+````
+
 
 ### Reference site
 **Wiring PI**  
