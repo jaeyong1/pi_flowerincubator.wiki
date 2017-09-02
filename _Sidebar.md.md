@@ -8,7 +8,7 @@
 * [Prevent duplicate execution][singleton]
 * [Upload image to ftp][sshupload]
 * [Take picture with PI camera][takepic]
-* [Check temperature and humidity][humidtemp]
+* [Get temperature and humidity][humidtemp]
 # System Setting for RaspberryPi
 * [PI camera setting][picam]
 * [Prevent entry into sleep mode][sleepmode]
@@ -31,7 +31,7 @@
 [setsamba]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-Samba-service
 [takepic]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Take-a-picture-with-a-PI-camera
 [singleton]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Prevent-duplicate-execution
-[humidtemp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Check-temperature-and-humidity
+[humidtemp]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Get-temperature-and-humidity
 [autostart]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Set-to-run-automatically-at-boot
 [sshupload]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Upload-files-to-ftp-server-with-ssh-and-scp
 [wlan]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Enable-wireless-LAN-interface-to-access-the-Internet
