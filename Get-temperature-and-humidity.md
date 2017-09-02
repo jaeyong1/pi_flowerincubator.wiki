@@ -8,7 +8,11 @@ Shopping at : [Eleparts](http://eleparts.co.kr/EPXHLWDP)
 ![pi-GPIO-22](http://www.uugear.com/wordpress/wp-content/uploads/2015/09/gpio_pins.jpg)  
 
 
-
+### 1. Get WiringPi from GIT
+````
+$ git clone git://git.drogon.net/wiringPi
+````
+### 2. 
 ### Reference site
 **Wiring PI**  
 http://wiringpi.com/download-and-install/  
