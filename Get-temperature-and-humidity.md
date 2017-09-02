@@ -195,7 +195,16 @@ def main():
 		print("[main] temperature = " + lst[1])
 ````
 
-
+### 6. Printed values that humidity and temperature
+````
+$ python getht.py
+[dht] humidity = 51.7 %
+[dht] temperature = 28.6 *C
+[main] humidity = 51.7
+[main] temperature = 28.6
+````
+  
+  
 ### Reference site
 **Wiring PI**  
 http://wiringpi.com/download-and-install/  
