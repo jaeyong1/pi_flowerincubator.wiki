@@ -13,15 +13,15 @@ Shopping at : [Eleparts](http://eleparts.co.kr/EPXHLWDP)
 $ git clone git://git.drogon.net/wiringPi
 ````  
 
-### 2. build
+### 2. build wiringPi(library)
 ````
 $ cd wiringPi/
 $ ./build
 ````
 
-### 3. make c file and write codes
+### 3. make c file and write codes with editor what you want to use
 ````
-$ nano dht.c
+vi dht.c
 ````
 ````
 /*
@@ -143,6 +143,26 @@ int main( void )
 }
 ````
 
+### 4. build my c codes
+````
+$ gcc dht.c -o dht.lib -lwiringPi
+````
+## 5. Test run you library
+- Because 1-wire communication is not stable, it can fail several times to read the value. If dht.lib fails to read the value, it retries, and if it reads successfully, the program ends.  
+- 1-wire는 안정성이 좋지않기때문에, 값을 읽는데 몇번의 실패를 할 수 있다. dht.lib는 값을 읽는것에 실패할경우 재시도를 하고, 성공적으로 읽으면 프로그램이 끝난다.
+````
+$ ./dht.lib
+Data not good, retry
+Data not good, retry
+Data not good, retry
+Data not good, retry
+OK. Humidity = 51.7 % Temperature = 28.6 *C
+
+````
+### 5. copy dht.lib to your python path
+````
+$ cp dht.lib ~/garden/pi_flowerincubator/
+````
 
 
 ### Reference site
