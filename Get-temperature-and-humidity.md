@@ -147,7 +147,7 @@ int main( void )
 ````
 $ gcc dht.c -o dht.lib -lwiringPi
 ````
-## 5. Test run you library
+### 5. Test run you library
 - Because 1-wire communication is not stable, it can fail several times to read the value. If dht.lib fails to read the value, it retries, and if it reads successfully, the program ends.  
 - 1-wire는 안정성이 좋지않기때문에, 값을 읽는데 몇번의 실패를 할 수 있다. dht.lib는 값을 읽는것에 실패할경우 재시도를 하고, 성공적으로 읽으면 프로그램이 끝난다.
 ````
@@ -159,12 +159,12 @@ Data not good, retry
 OK. Humidity = 51.7 % Temperature = 28.6 *C
 
 ````
-### 5. copy dht.lib to your python path
+### 6. copy dht.lib to your python path
 ````
 $ cp dht.lib ~/garden/pi_flowerincubator/
 ````
 
-## 6. Python code to get humidity and temperature data
+## 7. Python code to get humidity and temperature data
 - Python code to wrapping the dht.lib(c library)
 ````
 import subprocess
@@ -195,7 +195,7 @@ def main():
 		print("[main] temperature = " + lst[1])
 ````
 
-### 6. Printed values that humidity and temperature
+### 8. Printed values that humidity and temperature
 ````
 $ python getht.py
 [dht] humidity = 51.7 %
