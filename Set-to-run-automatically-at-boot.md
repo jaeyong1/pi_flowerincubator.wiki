@@ -14,3 +14,16 @@ add at last line<br>
 ## Check process
 
     ps -ef
+
+
+### edit rc.local
+````
+cd /etc
+root@raspberrypi:/etc# nano rc.local
+````
+### add run code before "exit 0"
+````
+python /home/pi/garden/pi_flowerincubator/flowerincubator.py &
+
+exit 0
+````
