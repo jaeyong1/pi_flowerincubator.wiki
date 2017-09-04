@@ -1,7 +1,7 @@
 ## run manually
 pi@raspberrypi:~ $ python garden/pi_flowerincubator/flowerincubator.py
 
-
+[SOME PROBLEM IN HERE]/...
 ## run automatically when boot up as daemon
 pi@raspberrypi:~ $ sudo nano /etc/profile <br>
 add at last line<br>
