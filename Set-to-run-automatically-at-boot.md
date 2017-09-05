@@ -12,7 +12,8 @@ add at last line<br>
 ### 1. make script
 - run "ps -ef" to check currently running application
 
-### 2. if not exist, start program
+### 2. Make script : If there is no process, restart it.
+- pscheck_run.sh
 ````
 #!/bin/bash 
 http="`ps -ef | grep flowerincubator.py | grep -v grep | wc -l`"
@@ -22,7 +23,18 @@ if [ "$http" -eq "0" ] ; then
 fi
 ````
 
-### 3. every 10 minute run by crabtab(linux util)
-### 4. start crabtab when boot up
+### 3. every 5 minutes, run script by crabtab(linux util)
+- edit scheduler
+````
+ $ crontab -e
+````
+- add command in first line
+````
+*/5 * * * * /home/pi/garden/pi_flowerincubator/pscheck_run.sh
+````
 
+### 4. start crabtab when boot up
+````
+
+````
 ==> If an application suddenly dies, it can be restarted
