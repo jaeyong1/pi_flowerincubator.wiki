@@ -8,7 +8,7 @@ add at last line<br>
 
     python /home/pi/garden/pi_flowerincubator/flowerincubator.py &
 
-## Restart when process dead
+## Restart when program terminated
 ### 1. Make script : If there is no process, restart it.
 ````
 $ vi pscheck_run.sh
