@@ -26,7 +26,7 @@ fi
 - use "wc -l" to count
 - if returned "0", start program
 
-### 3. every 5 minutes, run script by crabtab(linux util)
+### 3. every 5 minutes, run script by cron(linux util)
 - edit scheduler
 ````
  $ crontab -e
