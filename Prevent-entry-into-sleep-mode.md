@@ -5,4 +5,4 @@ pi@raspberrypi:~ $ su nano /etc/lightdm/lightdm.conf
     xserver-command=X -s 0 -dpms
 
 ````
-find command from [SeatDeafaults]. And remove #, add option
+- find command from [SeatDeafaults]. And remove #, add option
