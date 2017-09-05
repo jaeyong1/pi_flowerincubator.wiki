@@ -7,7 +7,7 @@
 - Price : 29,700 KRW
 
 ### DHT22 Temperature-Humidity Sensor (온습도센서)
-![DHT22](http://eleparts.co.kr/data/shopimages/EPX/HLW/DP/1701131631277bb8f6a53168e64a21312.jpg)  
+![DHT22](http://jaeyong1.cafe24.com/_GITHUB_IMG/ht.jpg)
 - Price : 11,000 KRW
 
 ### PCB LED BAR / LG Innotek
