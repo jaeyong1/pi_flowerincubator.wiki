@@ -8,4 +8,4 @@
 - Price : 29,700 KRW
 
 ### DHT22 Temperature-Humidity Sensor
-![pi-GPIO-22](http://www.uugear.com/wordpress/wp-content/uploads/2015/09/gpio_pins.jpg)  
+![DHT22](http://eleparts.co.kr/data/shopimages/EPX/HLW/DP/1701131631277bb8f6a53168e64a21312.jpg)  
