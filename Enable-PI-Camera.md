@@ -30,8 +30,9 @@ Recording the movie after default delay time(5sec) and save to video.h264
 raspivid -o video.h264
 ````
 
-Options
+### Options
 주로 사용하는 명령어
+
 ````
 -o, --output    : Output filename <filename> (-o 저장할 파일이름)
 -t, --timeout   : Time (in ms) before takes picture and shuts down (if not specified, set to 5s) 촬영전 대기시간, 기본값5초,단위 ms)
