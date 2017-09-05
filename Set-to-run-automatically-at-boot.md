@@ -43,7 +43,6 @@ pi@raspberrypi:~ $ ps -ef | grep cron
 root       379     1  0 13:38 ?        00:00:00 /usr/sbin/cron -f
 pi        1605  1586  0 13:42 pts/0    00:00:00 grep --color=auto cron
 
-## KILL program
 pi@raspberrypi:~ $ ps -ef | grep flower
 pi        1143  1022  1 13:39 tty1     00:00:02 python /home/pi/garden/pi_flowerincubator/flowerincubator.py
 pi        1611  1586  0 13:42 pts/0    00:00:00 grep --color=auto flower
