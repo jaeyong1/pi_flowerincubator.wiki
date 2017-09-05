@@ -1,14 +1,18 @@
 ## Start manually
+명령어를 입력하여 시작하는 방법
 pi@raspberrypi:~ $ python garden/pi_flowerincubator/flowerincubator.py
 
 
 ## Start automatically when boot up
+부팅과정중에 등록하여 시작하는 방법
 pi@raspberrypi:~ $ sudo nano /etc/profile <br>
 add at last line<br>
 
     python /home/pi/garden/pi_flowerincubator/flowerincubator.py &
 
 ## Restart when program terminated
+프로그램이 불시에 종료되었을때, 다시 실행시켜주는 방법
+
 ### 1. Make script : If there is no process, restart it.
 ````
 $ vi pscheck_run.sh
