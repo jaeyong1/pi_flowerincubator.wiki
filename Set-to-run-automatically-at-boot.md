@@ -52,11 +52,10 @@ pi@raspberrypi:~ $ ps -ef | grep flower
 pi        1613  1586  0 13:42 pts/0    00:00:00 grep --color=auto flower
 
 ````
-- I can see that program is running
+- Every 5 mins, script is runned by cron (restarted on 13:45)
 ````
 pi@raspberrypi:~ $ ps -ef | grep flower
 pi        1637     1  0 13:45 ?        00:00:02 python /home/pi/garden/pi_flowerincubator/flowerincubator.py
 pi        1693  1586  0 13:49 pts/0    00:00:00 grep --color=auto flower
 pi@raspberrypi:~ $
 ````
-==> If an application suddenly dies, it can be restarted
