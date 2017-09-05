@@ -12,7 +12,7 @@
 
 ### PCB LED BAR / LG Innotek
 ![ledbar](http://jaeyong1.cafe24.com/_GITHUB_IMG/ledbar.jpg)
-- Price : 3,820 KRW
+- Price : 3,820 KRW / 50cm
 
 ### CT-8025 White LED-4P / Coolertec
 ![ledbar](http://jaeyong1.cafe24.com/_GITHUB_IMG/cooler.jpg)
