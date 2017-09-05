@@ -1,10 +1,8 @@
-## start manually
+## Start manually
 pi@raspberrypi:~ $ python garden/pi_flowerincubator/flowerincubator.py
 
 
-http://www.rasplay.org/?p=4854
-
-## start automatically when boot up
+## Start automatically when boot up
 pi@raspberrypi:~ $ sudo nano /etc/profile <br>
 add at last line<br>
 
