@@ -18,16 +18,19 @@ pi@raspberrypi:~ $ sudo raspi-config
 ### 3. After reboot, you can use raspistill and raspivid commands for using pi camera.  
 재부팅 후 raspistill 또는 raspivid 명령어로 카메라를 사용합니다.  
 
+Take a picture after default delay time(5sec) and save to image.jpg
 사진 촬영(기본값:5초 후 촬영)후 image.jpg로 저장
 ````
 raspistill -o image.jpg
 ````
 
+Recording the movie after default delay time(5sec) and save to video.h264
 동영상 촬영(기본값:5초간 촬영) video.h264로 저장.
 ````
 raspivid -o video.h264
 ````
 
+Options
 주로 사용하는 명령어
 ````
 -o, --output    : Output filename <filename> (-o 저장할 파일이름)
@@ -41,12 +44,12 @@ raspivid -o video.h264
 -br -> 밝기 조정(0~100)
 ````
 
-리사이즈를 위해서 ..
+Resize the picture
 ````
 sudo apt-get install imagemagick
 ````
 Example
 ````
 convert example.png -resize 200×100 example.png
-convert example.png -resize 200 example.png (가로만 설정)
+convert example.png -resize 200 example.png    => width only
 ````
