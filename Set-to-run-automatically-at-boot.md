@@ -9,10 +9,11 @@ add at last line<br>
     python /home/pi/garden/pi_flowerincubator/flowerincubator.py &
 
 ## Restart when process dead
-### 1. make script
-- run "ps -ef" to check currently running application
-
-### 2. Make script : If there is no process, restart it.
+### 1. Make script : If there is no process, restart it.
+- first, run "ps -ef" to check currently running application
+- use "grep" for filtering
+- use "grep -v" for filtering
+- use "wc -l" to count
 - pscheck_run.sh
 ````
 #!/bin/bash 
