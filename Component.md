@@ -18,6 +18,6 @@
 ![ledbar](http://jaeyong1.cafe24.com/_GITHUB_IMG/cooler.jpg)
 - Price : 2,930 KRW
 
-### Relay확장보드
+### 2Ch Relay Expansion board(2채널 릴레이 확장보드)
 ![ledbar](http://jaeyong1.cafe24.com/_GITHUB_IMG/2chrelay.jpg)
 - Price : 6,000 KRW
