@@ -47,7 +47,7 @@ echo <<< EOD
 EOD;
 }
 
-// '도움말' 단어가 들어있을때 처리
+// '도움말' 버튼 처리
 else if( $content == "도움말" || $content == "help")
 {
 echo <<< EOD
