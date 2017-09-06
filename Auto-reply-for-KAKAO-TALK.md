@@ -67,3 +67,9 @@ RewriteEngine On
 RewriteCond %{REQUEST_FILENAME} !-f
 RewriteRule ^([^\.]+)$ $1.php [NC,L]
 ````
+
+## 앱 URL설정
+플러스친구 관리자 센터에 로그인 후에
+스마트채팅 -> API형 -> 설정 -> 앱URI에 위 3개파일이 있는 경로를 입력하고 테스트를 하면
+/keyboard를 호출해서 응답이 잘 왔으면 OK입니다.
+![](http://jaeyong1.cafe24.com/_GITHUB_IMG/kakao1.jpg)
