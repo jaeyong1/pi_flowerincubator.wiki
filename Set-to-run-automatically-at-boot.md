@@ -51,13 +51,16 @@ pi        1605  1586  0 13:42 pts/0    00:00:00 grep --color=auto cron
 pi@raspberrypi:~ $ ps -ef | grep flower
 pi        1143  1022  1 13:39 tty1     00:00:02 python /home/pi/garden/pi_flowerincubator/flowerincubator.py
 pi        1611  1586  0 13:42 pts/0    00:00:00 grep --color=auto flower
+````
+- kill process (at 13:42)
+````
 pi@raspberrypi:~ $ kill 1143
 
 pi@raspberrypi:~ $ ps -ef | grep flower
 pi        1613  1586  0 13:42 pts/0    00:00:00 grep --color=auto flower
 
 ````
-- Every 5 mins, script is runned by cron (restarted on 13:45)
+- Every 5 mins, script is runned by cron (restarted at 13:45)
 ````
 pi@raspberrypi:~ $ ps -ef | grep flower
 pi        1637     1  0 13:45 ?        00:00:02 python /home/pi/garden/pi_flowerincubator/flowerincubator.py
