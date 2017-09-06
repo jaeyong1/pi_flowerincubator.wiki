@@ -62,6 +62,22 @@ echo <<< EOD
 EOD;
 }
 
+// 그밖의 문장일때랜덤 
+else
+{
+	$ran = mt_rand(1, 10);
+	if ($ran==1) $outment ="앗!!! 음~~";
+	else if ($ran==2) $outment ="아닐꺼예요..";
+	else if ($ran==3) $outment ="오호! 그런가요~~";
+	else if ($ran==4) $outment ="음~ 그렇군요..";
+	else if ($ran==5) $outment ="알았어요ㅎㅎㅎ";
+	else if ($ran==6) $outment ="쳇-_-;";
+	else if ($ran==7) $outment ="오케이!!^^";
+	else if ($ran==8) $outment ="음..음..";
+	else if ($ran==9) $outment ="그건쫌아님요..";
+	else $outment="그래요^^";
+	
+echo <<< EOD
 ````
 
 ## .htaccess
