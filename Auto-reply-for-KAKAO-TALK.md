@@ -37,6 +37,21 @@ echo <<< EOD
     }    
 EOD;
 }
+// '도움말' 버튼 처리
+else if( $content == "도움말" || $content == "help")
+{
+echo <<< EOD
+    {
+        "message": {
+            "text": "지원하는 명령어는 다음과 같습니다. 시작:서버가 살아있는지 확인합니다. 상태:현재 화분의 상태를 알려줍니다. 사진:최근찍은 사진을 보여줍니다. 그밖에 불꺼, 불켜, 팬켜, 팬꺼 그밖에 문장에 대답을 합니다.",
+            "message_button": {
+    "label": "YONGSLAB.COM 바로가기",
+    "url": "http://yongslab.com"
+  }
+        }
+    }    
+EOD;
+}
 
 // '사진'이란 단어가 포함되었을때 처리
 else if( strpos($content, "사진") !== false )
