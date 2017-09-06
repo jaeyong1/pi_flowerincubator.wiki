@@ -1,1 +1,31 @@
 https://github.com/plusfriend/auto_reply
+# PHP를 사용하여 카카오톡 자동응답을 사용하기 위해서는 3개의 파일이 필요합니다.
+
+## keyboard.php
+- 처음 대화방에 들어갔을때 보이는 버튼을 정의할 수 있습니다.
+- 버튼을 누르면 해당내용이 채팅으로 전송됩니다.
+````
+<?php 
+echo <<< EOD
+{
+    "type" : "buttons",
+    "buttons" : ["도움말", "화분상태", "최근화분사진"]
+}
+EOD;
+ 
+?>
+````
+
+## message.php
+
+
+## .htaccess
+- 실제로 카카오톡 서버에 URL을 입력하면 /keyboard 또는 /message로 접근합니다.
+- 위 PHP파일을 확장자 없이 올려놓으면 우리의 웹서버는 php파일로 인식하지 않기 때문에 그냥 텍스트가 뿌려집니다.
+- 따라서, 확장자 없이 파일이름만으로 접근했을때에 PHP로 바꿔서 접근할 수 있게 추가설정을 합니다.
+- 물론, 직접 아파치서버 설정을 바꿔서 파일에 php확장자 없이도 동작하게 할 수도 있지만, 이는 서버의 고급설정이며 저렴한 유료계정중에는 변경을 허용하지 않는 경우도 많습니다.
+````
+RewriteEngine On
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.php [NC,L]
+````
