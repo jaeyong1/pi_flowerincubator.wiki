@@ -24,8 +24,8 @@ EOD;
 ````
 
 ## message.php
-````
 - PHP에서 단어를 비교해서 사용가능
+````
 // '안녕'이란 단어가 포함되었을때 처리
 else if( strpos($content, "안녕") !== false )
 {
