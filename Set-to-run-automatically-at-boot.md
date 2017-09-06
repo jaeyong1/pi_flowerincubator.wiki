@@ -16,7 +16,8 @@ add at last line<br>
 ### 1. Make script : If there is no process, restart it.
 ````
 $ vi pscheck_run.sh
-
+````
+````
 #!/bin/bash 
 http="`ps -ef | grep flowerincubator.py | grep -v grep | wc -l`"
 if [ "$http" -eq "0" ] ; then
