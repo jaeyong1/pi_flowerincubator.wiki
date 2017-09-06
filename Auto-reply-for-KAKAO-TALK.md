@@ -27,6 +27,13 @@ EOD;
 - 카카오톡으로 글을 입력하면, 카카오톡서버가 이 파일을 실행시켜줌
 - 간단히 if문으로 특정단어가 포함되었는지 확인하여 응답함
 ````
+header('Content-Type: application/json; charset=utf-8;');
+// 요청을 받아 저장
+$data = json_decode(file_get_contents('php://input'), true);
+ 
+// 받은 요청에서 content 항목 설정
+$content = $data["content"];
+...
 
 // '안녕'이란 단어가 포함되었을때 처리
 else if( strpos($content, "안녕") !== false )
