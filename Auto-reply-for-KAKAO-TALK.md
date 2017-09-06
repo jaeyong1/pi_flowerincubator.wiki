@@ -1,4 +1,4 @@
-https://github.com/plusfriend/auto_reply
+
 # PHP를 사용하여 카카오톡 자동응답을 사용하기 위해서는 3개의 파일이 필요합니다.
 
 ## keyboard.php
