@@ -26,6 +26,7 @@ EOD;
 ## message.php
 - PHP에서 단어를 비교해서 사용가능
 ````
+
 // '안녕'이란 단어가 포함되었을때 처리
 else if( strpos($content, "안녕") !== false )
 {
@@ -37,7 +38,8 @@ echo <<< EOD
     }    
 EOD;
 }
-// '도움말' 버튼 처리
+
+// '도움말' 단어가 들어있을때 처리
 else if( $content == "도움말" || $content == "help")
 {
 echo <<< EOD
@@ -93,6 +95,13 @@ else
 	else $outment="그래요^^";
 	
 echo <<< EOD
+    {
+        "message": {
+            "text": "$outment"
+        }
+    }    
+EOD;
+}
 ````
 
 ## .htaccess
