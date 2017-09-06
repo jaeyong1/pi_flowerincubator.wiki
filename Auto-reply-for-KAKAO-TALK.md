@@ -17,7 +17,45 @@ EOD;
 ````
 
 ## message.php
+````
+단어를 비교해서 사용가능
+// '안녕'이란 단어가 포함되었을때 처리
+else if( strpos($content, "안녕") !== false )
+{
+echo <<< EOD
+    {
+        "message": {
+            "text": "안녕하세요~~ 화분입니다^^"
+        }
+    }    
+EOD;
+}
 
+// '사진'이란 단어가 포함되었을때 처리
+else if( strpos($content, "사진") !== false )
+{
+	$dir = '../pictures';
+	$files = scandir($dir);
+	rsort($files);
+	//echo "latest :".$files[0]."\n";
+	$picurl = "http://jaeyong1.cafe24.com/garden/pictures/".$files[0];
+	$pictext = "가장 최근사진을 불러옵니다. ". $files[0];
+echo <<< EOD
+    {
+        "message": {        
+        	  "text": "$pictext" , 
+            "photo" : {
+            	"url": "$picurl" ,
+      				"width": 640,
+      				"height": 480
+            }
+          
+        }
+    }    
+EOD;
+}
+
+````
 
 ## .htaccess
 - 실제로 카카오톡 서버에 URL을 입력하면 /keyboard 또는 /message로 접근합니다.
