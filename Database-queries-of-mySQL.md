@@ -1,9 +1,20 @@
-두개의 테이블을 사용합니다.
-1. 웹이나 카카오톡을 통해서 내린 명령을 쌓아놓는 테이블
-- 순차적으로 하나씩 라즈베리파이가 읽어가면서 처리합니다.
-- 하나가 완료되면 그다음것을 읽어갑니다.
-2. 현재 화분의 설정상태를 저장하는 테이블
-- 불시의 프로그램종료, 전원차단 등의 상태를 대비하여 
+## This project uses two tables.
+이 프로젝트는 두개의 테이블을 사용합니다.
+
+### 1. A table that stacks commands created through web pages or KakaoTalk
+1. 웹페이지나 카카오톡을 통해서 만들어진 명령을 쌓아놓는 테이블
+- Raspberry pie is taken one by one and processed sequentially from old command.
+- When one is completed, take the next one.
+- 오래된 명령부터 순차적으로 하나씩 라즈베리파이가 가져가서 처리합니다.
+- 하나가 완료되면 그다음것을 가져갑니다.
+
+### 2. Table to save current setting status
+2. 현재 설정상태를 저장하는 테이블
+- Save the current state in case of sudden program termination, power off, etc.
+- Checks past status and keeps status when rebooting.
+- 급작스런 프로그램종료, 전원차단 등의 상태를 대비하여 현재상태를 저장해둡니다.
+- 재부팅시에 과거상태를 확인하고 상태를 계속 유지합니다.
+
 
 ````
 -- phpMyAdmin SQL Dump
