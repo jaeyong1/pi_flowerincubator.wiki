@@ -20,7 +20,7 @@ $mysql_charset = 'utf8';
 
 include 'db_config.php';
 
-//1. DB 연결
+//1. get mysql connection
 $connect = @mysql_connect($mysql_hostname.':'.$mysql_port, $mysql_username, $mysql_password); 
 
 if(!$connect){
@@ -29,13 +29,13 @@ if(!$connect){
 } else {
 	//echo '[연결성공]<br>';
 }
-//2. DB 선택
+//2. Select Database
 @mysql_select_db($mysql_database, $connect) or die('DB 선택 실패');
 
-//3. 문자셋 지정
+//3. Select character set
 mysql_query(' SET NAMES '.$mysql_charset);
 
-//4. 쿼리 생성
+//4. query to get information
 $query = 'SELECT * FROM
   tb_remote
   where state = \'waiting\'
@@ -43,7 +43,7 @@ $query = 'SELECT * FROM
   limit 0,1
 ';
 
-//5. 쿼리 실행
+//5. Excution
 $result = mysql_query($query);
  
 // Create XML
