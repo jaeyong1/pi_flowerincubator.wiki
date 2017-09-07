@@ -80,7 +80,7 @@ INSERT INTO `tb_remote_garden_now` (`tm`, `lamp`, `fan`, `humidity`, `temperatur
 
 
 
-## PHP code that how to access the DB
+## how to access the DB (PHP)
 ### db_config.php
 - You need to contact your server administrator for this information.
 - 이 정보는 서버관리자에게 문의해야 합니다.
