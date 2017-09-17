@@ -3,7 +3,6 @@
 * [Home(KOR)][homekor]
 # Hardware
 * [Components][comp]
-* [Circuit][circuit]
 # Python code for RaspberryPi
 * [Prevent duplicate execution][singleton]
 * [Get temperature and humidity][humidtemp]
