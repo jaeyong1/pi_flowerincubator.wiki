@@ -1,7 +1,7 @@
 # Introduction
 * [Home][home]
 * [Home(KOR)][homekor]
-* [Intro(KOR)][magazin]
+* [매거진][magazin]
 # Hardware
 * [Components][comp]
 # Python code for RaspberryPi
