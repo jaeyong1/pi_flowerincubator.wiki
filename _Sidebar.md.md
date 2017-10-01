@@ -1,6 +1,7 @@
 # Introduction
 * [Home][home]
 * [Home(KOR)][homekor]
+* [Intro(KOR)][magazin]
 # Hardware
 * [Components][comp]
 # Python code for RaspberryPi
@@ -42,3 +43,4 @@
 [kakao]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Auto-reply-for-KAKAO-TALK
 [refsite]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Reference-site
 [sortfile]: https://github.com/jaeyong1/pi_flowerincubator/wiki/Get-latest-image-file
+[magazin]: https://github.com/jaeyong1/pi_flowerincubator/wiki/HOME_KOR2
