@@ -7,14 +7,14 @@ pi@raspberrypi:~ $ sudo smbpasswd -a pi
 ## step 3. add config for pi user
 pi@raspberrypi:~ $ sudo vi /etc/samba/smb.conf
 
-[pi]
-comment = pi
-path=/home/pi
-writable = yes
-browseable = yes
-guest ok = yes
-create mask = 0600
-directory mask = 0700
+    [pi]
+    comment = pi
+    path=/home/pi
+    writable = yes
+    browseable = yes
+    guest ok = yes
+    create mask = 0600
+    directory mask = 0700
 
 
 
